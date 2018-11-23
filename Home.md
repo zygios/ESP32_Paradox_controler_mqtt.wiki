@@ -1,0 +1,3 @@
+Paradox serial pinouts:
+
+
