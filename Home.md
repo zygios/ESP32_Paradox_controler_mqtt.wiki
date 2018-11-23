@@ -6,6 +6,10 @@
 * domoticz/out - getting mqtt messages form Domoticz (will work later on this feature)
 * paradox/status - (will work later on this feature)
 
+# Domoticz configuration
+## Paradox status selector switch
+
+## Paradox sensor in Domoticz
 
 
 
