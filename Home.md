@@ -1,4 +1,4 @@
-Paradox serial pinout:
+Paradox serial pinout:    
 `[------|`    
 `| TX |  TX2 of ESP32`    
 `| RX |  RX2 of ESP32`    
