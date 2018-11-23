@@ -8,8 +8,9 @@
 
 # Domoticz configuration
 ## Paradox status selector switch
-
+![Domoticz_switch](https://github.com/zygios/ESP32_Paradox_controler_mqtt/blob/master/domoticz_paradox_status_switch.JPG)
 ## Paradox sensor in Domoticz
+![Domoticz_sensors/switches](https://github.com/zygios/ESP32_Paradox_controler_mqtt/blob/master/domoticz_config_1.JPG)
 
 
 
