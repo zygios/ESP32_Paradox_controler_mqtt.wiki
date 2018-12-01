@@ -22,4 +22,10 @@
 ## Domoticz lua script for sending message to Paradox controller
 [Script Domoticz_lua_script_Paradox_status.lua](https://github.com/zygios/ESP32_Paradox_controler_mqtt/blob/master/Domoticz_lua_script_Paradox_status.lua)
 
+##Acknowledgments
+
+This work is inspired or uses parts from the following projects:
+* https://harizanov.com/2014/07/interfacing-with-paradox-home-security-system-attempt-2/
+* https://github.com/maragelis/ParadoxRs232toMqtt
+
 
