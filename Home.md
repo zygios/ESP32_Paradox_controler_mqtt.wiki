@@ -1,5 +1,12 @@
 # Paradox serial pinout:    
 ![Paradox serial pinout](https://github.com/zygios/ESP32_Paradox_controler_mqtt/blob/master/Paradox_serial_pinout.JPG)    
+`[-----|    `
+`| TX|  RX of ESP`
+`| RX|  TX of ESP`
+`| GRD |  GRD of ESP32`
+`| VCC |  `
+`[-----| `
+`I have used a cross connection to the esp`
 
 # Using MQTT Topics are:
 * domoticz/in - sending mqtt messages to Domoticz
