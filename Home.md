@@ -12,5 +12,7 @@
 ## Paradox sensors in Domoticz
 ![Domoticz_sensors/switches](https://github.com/zygios/ESP32_Paradox_controler_mqtt/blob/master/domoticz_config_1.JPG)
 
+## Domoticz lua script for sending message to Paradox controller
+[Script Domoticz_lua_script_Paradox_status.lua](https://github.com/zygios/ESP32_Paradox_controler_mqtt/blob/master/Domoticz_lua_script_Paradox_status.lua)
 
 
